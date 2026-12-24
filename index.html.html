@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Mannat! 💗</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap');
+:root{--pink:#e85d8c;--deep:#c83e73;--pale:#fff4f7;--ink:#684452}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Nunito,sans-serif;color:var(--ink);background:#fff5f7;overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}
+#app{min-height:100svh;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 20%,#ffe1ea,transparent 32%),linear-gradient(145deg,#fff8fa,#ffedf2)}
+.screen{min-height:100svh;display:none;position:relative;padding:30px 18px 45px;align-items:center;justify-content:center;flex-direction:column;text-align:center;animation:appear .8s ease both}
+.screen.active{display:flex}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.eyebrow{letter-spacing:4px;font-size:10px;font-weight:800;color:#c68b9e;text-transform:uppercase}
+h1,h2{font-family:'DM Serif Display',serif;font-weight:400;margin:10px 0;color:#cf527b}
+h1{font-size:clamp(42px,9vw,68px)}h2{font-size:clamp(30px,7vw,45px)}
+p{line-height:1.65}.small{font-size:13px;color:#9b7783}
+.btn{background:linear-gradient(110deg,#ed78a0,#cf4779);color:white;border-radius:40px;padding:14px 28px;min-width:190px;box-shadow:0 9px 20px #d85d8b35;font-weight:800;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px #d85d8b50}.btn:active{transform:scale(.98)}
+.panel{width:min(100%,470px);padding:28px 24px;border-radius:25px;background:#ffffffd9;box-shadow:0 12px 35px #a94d6b18;border:1px solid #fff}
+.cake-icon{font-size:76px;display:block;margin:20px 0 12px;filter:drop-shadow(0 8px 5px #e99ab255)}
+.sparkle{position:absolute;color:#f2a5bd;animation:twinkle 2s infinite alternate}@keyframes twinkle{to{opacity:.25;transform:scale(.7)}}
+#dark{background:radial-gradient(circle at 50% 35%,#29213c,#100f20 72%);color:#fff}
+#dark h2{color:#f3d8e4}#dark .eyebrow{color:#b8a4c6}#dark p{color:#d7c9dc}
+.moon{position:absolute;top:9%;right:12%;font-size:45px}.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.5px);background-size:73px 73px;opacity:.25}
+#decor{background:linear-gradient(#fff7f9,#fff0f4)}
+.lights{position:absolute;top:0;left:0;width:100%;height:85px;display:flex;justify-content:space-around;align-items:flex-start;padding:0 12px;border-top:2px solid #d7a4b5}
+.bulb{width:15px;height:24px;border-radius:50% 50% 45% 45%;margin-top:7px;box-shadow:0 0 16px currentColor;position:relative}
+.bulb:before{content:"";position:absolute;top:-6px;left:5px;width:5px;height:7px;background:#b88d9d}
+.bulb:nth-child(4n+1){background:#ff9bb3;color:#ff9bb3}.bulb:nth-child(4n+2){background:#ffc66e;color:#ffc66e}.bulb:nth-child(4n+3){background:#8ed9e8;color:#8ed9e8}.bulb:nth-child(4n){background:#c6a1ed;color:#c6a1ed}
+.bunny{position:absolute;right:7%;top:95px;font-size:48px}
+#celebrate .panel{margin-top:65px}#celebrate .btn{margin-top:30px}
+.cake-wrap{width:min(90vw,360px);height:260px;position:relative;margin:12px auto 20px;display:flex;align-items:end;justify-content:center;touch-action:pan-y}
+.cake{width:230px;height:115px;position:relative;border-radius:50% 50% 18px 18px;background:linear-gradient(#ffb4ca 0 22%,#e96796 23% 100%);box-shadow:inset 0 -12px #d94d80,0 15px 20px #b94a7025;transition:transform .7s}
+.cake:before{content:"";position:absolute;left:-7px;top:5px;width:244px;height:42px;border-radius:50%;background:#ffe0e9;border-bottom:7px solid #f18cac}
+.cake:after{content:"";position:absolute;left:20px;top:38px;width:190px;height:12px;border-radius:50%;border-top:4px solid #fff1f5}
+.candle{position:absolute;z-index:2;top:-48px;left:calc(50% - 5px);width:10px;height:48px;border-radius:4px;background:repeating-linear-gradient(45deg,#fff 0 6px,#f3a0b7 6px 11px)}
+.flame{position:absolute;top:-24px;left:-3px;font-size:20px;animation:flicker .45s infinite alternate;transform-origin:bottom}@keyframes flicker{to{transform:rotate(7deg) scale(.9)}}
+.knife{position:absolute;top:15px;left:0;font-size:44px;transform:rotate(-35deg);opacity:0;transition:all 1s;pointer-events:none}
+.cake-wrap.cut .knife{opacity:1;left:58%;top:65px}.cake-wrap.cut .cake{transform:scaleX(.92) rotate(-2deg)}
+.drag-hint{font-size:12px;color:#a47b8a}.progress{height:5px;width:160px;background:#f4d8e1;border-radius:10px;margin:15px auto;overflow:hidden}.progress span{display:block;width:0;height:100%;background:#df5b8b;transition:width .8s}
+.wish-art{font-size:90px;margin:15px}.wish-box{background:#fff;border-radius:22px;padding:20px;box-shadow:0 8px 25px #b85a7a17;width:min(100%,410px)}
+.wish-cards{display:grid;gap:15px;width:min(100%,440px);margin:18px auto}
+.flip-card{height:170px;perspective:1000px;cursor:pointer}
+.flip-inner{height:100%;position:relative;transform-style:preserve-3d;transition:transform .65s}
+.flip-card.flipped .flip-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:20px;background:#fff;padding:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 8px 25px #b85a7a16;border:1px solid #f8e2e9}
+.face.back{transform:rotateY(180deg);background:#fff9fb}.face .num{font-size:10px;letter-spacing:3px;color:#c58b9e;font-weight:800}.face p{font-size:14px;margin:10px 0}.face .art{font-size:45px}
+#final{background:linear-gradient(145deg,#fff7f9,#fce5ed)}
+.letter{width:min(100%,490px);text-align:left;background:#fffdfd;padding:30px 27px;border-radius:5px 5px 18px 18px;box-shadow:0 14px 40px #8e48601d;position:relative;transform:rotate(-.5deg);border-top:5px solid #eaa0b8}
+.letter:before{content:"";position:absolute;inset:12px;border:1px solid #f4dce5;pointer-events:none}
+.letter>*{position:relative}.letter .salute{font-family:Caveat,cursive;font-size:30px;color:#d45480;margin:0 0 8px}
+.letter p{font-size:14px;line-height:1.65;margin:10px 0}.letter .sign{font-family:Caveat,cursive;font-size:25px;color:#d45480;text-align:right;margin-top:15px}
+.restart{margin-top:22px;background:#fff;color:#c94e7b;border:1px solid #f1cada;border-radius:30px;padding:10px 22px;font-weight:800}
+.confetti{position:fixed;top:-20px;width:9px;height:13px;z-index:10;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.2}}
+@media(min-width:700px){.screen{padding:40px}.wish-cards{grid-template-columns:1fr 1fr}.flip-card{height:190px}}
+</style>
+</head>
+<body>
+<div id="app">
+<section class="screen active" id="intro">
+ <span class="sparkle" style="top:15%;left:13%">✦</span><span class="sparkle" style="top:25%;right:15%">✧</span>
+ <div class="panel">
+  <div class="eyebrow">A LITTLE SURPRISE FOR YOU</div>
+  <span class="cake-icon">🎂</span>
+  <div class="eyebrow">MADE WITH LOTS OF LOVE</div>
+  <h2>Ready to open it?</h2>
+  <p class="small">A tiny birthday adventure is waiting for you…</p>
+  <button class="btn" onclick="go('dark')">Open your surprise ✨</button>
+ </div>
+ <p class="small" style="margin-top:22px">💗 🎀 🥳</p>
+</section>
+<section class="screen" id="dark">
+ <div class="stars"></div><div class="moon">🌙</div>
+ <div class="eyebrow">SHHH…</div><h2>The room is dark.</h2><p>Someone special is waiting for a little magic.</p>
+ <button class="btn" onclick="go('decor')">Turn on the lights</button>
+</section>
+<section class="screen" id="decor">
+ <div class="lights" id="lights"></div><div class="bunny">🧸</div>
+ <div class="panel"><div class="eyebrow">LET'S MAKE IT SPECIAL</div><h2>Set the mood</h2><p class="small">A little sparkle, a little colour, and lots of love.</p>
+ <button class="btn" onclick="go('celebrate')">Decorate the room 🎈</button></div>
+</section>
+<section class="screen" id="celebrate">
+ <div class="lights" id="lights2"></div><div class="bunny">🧸</div>
+ <div class="panel"><div class="eyebrow">CELEBRATION MODE</div><h1 style="font-size:clamp(38px,8vw,55px)">Happy Birthday<br>MANNAT!</h1>
+ <p>A tiny celebration page for Mannat, made with lots of love.</p></div>
+ <button class="btn" onclick="go('cake')">Let's celebrate 💗</button>
+</section>
+<section class="screen" id="cake">
+ <div class="eyebrow">CAKE TIME</div><h2>Cut the cake and make a wish</h2>
+ <div class="wish-box"><div class="eyebrow">DRAG ACROSS THE CAKE TO CUT IT</div><p style="font-weight:800;font-size:14px">Swipe through the progress bar to complete the cut.</p>
+  <div class="cake-wrap" id="cakeWrap" ontouchstart="startCut(event)" ontouchmove="moveCut(event)" onmousedown="startCut(event)" onmousemove="moveCut(event)" onmouseup="endCut()">
+   <div class="cake"><div class="candle"><span class="flame">🔥</span></div></div><div class="knife">🔪</div>
+  </div><div class="progress"><span id="progress"></span></div><div class="drag-hint" id="dragHint">Drag across the cake to cut it ✨</div>
+ </div><button class="btn" id="cakeNext" style="margin-top:20px;opacity:.5" disabled onclick="go('wish')">Cut the cake 🎂</button>
+</section>
+<section class="screen" id="wish">
+ <div class="eyebrow">MAKE A WISH</div><h2>Close your eyes and make a wish</h2>
+ <div class="wish-art">🎀</div><p class="small">Take a deep breath and wish for something beautiful.</p>
+ <button class="btn" onclick="go('cards')">I made my wish ✨</button>
+</section>
+<section class="screen" id="cards">
+ <div class="eyebrow">A FEW LITTLE WISHES</div><h2>Flip these birthday wishes</h2><p class="small">Each card hides a little message. Tap to flip!</p>
+ <div class="wish-cards">
+  <div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="face"><span class="num">01 · TAP TO FLIP</span><p>May your days be filled with laughter, love, and sweet moments.</p><span>💗</span></div><div class="face back"><span class="art">🌷</span><p>May you always find reasons to smile and people who make you feel loved.</p></div></div></div>
+  <div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-inner"><div class="face"><span class="num">02 · TAP TO FLIP</span><p>I hope this year brings calm, confidence, good surprises, and people who cheer for you loudly.</p><span>✨</span></div><div class="face back"><span class="art">🧸</span><p>Never forget how special you are. You deserve every beautiful thing coming your way!</p></div></div></div>
+ </div>
+ <button class="btn" onclick="go('discovered')">Show me the last surprise 💌</button>
+</section>
+<section class="screen" id="discovered">
+ <div class="panel"><div class="eyebrow">ALL WISHES DISCOVERED!</div><div style="font-size:65px;margin:15px">💌</div><h2>One last thing…</h2><p class="small">Now open your final birthday message.</p><button class="btn" onclick="go('final')">Open Final Message 💗</button></div>
+ <p class="small">Stay here, birthday girl ✨</p>
+</section>
+<section class="screen" id="final">
+ <div class="eyebrow" style="margin-bottom:15px">A LETTER JUST FOR YOU</div>
+ <article class="letter">
+  <p class="salute">Happiest Birthday Mannat! 🎂🎉🥳</p>
+  <p>You know what, you are not just my friend, you are literally one of the best things that happened to me 🫶✨</p>
+  <p>With you I can be my real, stupid, weird, full version and you never judge me, you just laugh with me and make everything better 😂💖</p>
+  <p>Thank you for always being there, for listening to my bakwaas❤️</p>
+  <p>I really hope this year brings you everything you dream of - success, happiness, peace💫</p>
+  <p>Stay the same, stay happy, stay mine - 🤝💕</p>
+  <p>Enjoy your day to the fullest! 🎊🎁🎈</p>
+ </article>
+ <button class="restart" onclick="restart()">↻ Relive the surprise</button>
+</section>
+</div>
+<script>
+const ids=['intro','dark','decor','celebrate','cake','wish','cards','discovered','final'];
+function go(id){
+ document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ window.scrollTo({top:0,behavior:'smooth'});
+ if(id==='celebrate'||id==='discovered'||id==='final')confetti();
+}
+function restart(){document.getElementById('cakeWrap').classList.remove('cut');document.getElementById('progress').style.width='0%';document.getElementById('cakeNext').disabled=true;document.getElementById('cakeNext').style.opacity='.5';document.getElementById('dragHint').textContent='Drag across the cake to cut it ✨';go('intro')}
+['lights','lights2'].forEach(id=>{const el=document.getElementById(id);for(let i=0;i<15;i++){let b=document.createElement('span');b.className='bulb';el.appendChild(b)}});
+let cutting=false,amount=0;
+function startCut(e){if(!document.getElementById('cake').classList.contains('active'))return;cutting=true;moveCut(e)}
+function moveCut(e){if(!cutting)return;amount=Math.min(100,amount+5);document.getElementById('progress').style.width=amount+'%';if(amount>=100){document.getElementById('cakeWrap').classList.add('cut');document.getElementById('cakeNext').disabled=false;document.getElementById('cakeNext').style.opacity='1';document.getElementById('dragHint').textContent='Yay! The cake is cut. Make your wish! 🎉';cutting=false}}
+function endCut(){cutting=false}
+document.addEventListener('mouseup',endCut);document.addEventListener('touchend',endCut);
+function confetti(){const colors=['#f28bad','#ffd17b','#b8a0e8','#8fd8df','#f6a6b9'];for(let i=0;i<55;i++){let c=document.createElement('i');c.className='confetti';c.style.left=Math.random()*100+'vw';c.style.background=colors[i%colors.length];c.style.animationDuration=(2.5+Math.random()*3)+'s';c.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(c);setTimeout(()=>c.remove(),6500)}}
+</script>
+</body>
+</html>
